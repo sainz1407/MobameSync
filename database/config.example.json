@@ -17,7 +17,7 @@
     "hinatazaka46": "/hinatazaka46"
   },
   "Timezone": {
-    "TZ": "Asia/jakarta"
+    "TZ": "Asia/Jakarta"
   },
   "Databases": {
     "groups": "groups",
@@ -27,12 +27,12 @@
   },
   "Telegram_Config": {
     "service": true,
-    "servicemode": "debug",
+    "servicemode": "prod",
     "botdebugtoken": "",
     "botfinaltoken": "",
-    "ownerid": ,
-    "botdebuggroup": ,
-    "botfinalgroup": ,
+    "ownerid": 0,
+    "botdebuggroup": "",
+    "botfinalgroup": 0,
     "prefix": "\u3007\u3007"
   },
   "Sakamichi_App": {

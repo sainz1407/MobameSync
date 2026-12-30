@@ -39,8 +39,7 @@ NogiPlainHeaders = {
   'content-type'    : contenttype,
   'accept'          : accept,
   'accept-language' : acceptlanguage,
-  'accept-encoding' : acceptencodingA,
-  'accept-encoding' : acceptencodingB,
+  'accept-encoding' : f'{acceptencodingA}, {acceptencodingB}',
   'TE'              : TE,
 }
 
@@ -52,8 +51,7 @@ SakuPlainHeaders = {
   'content-type'    : contenttype,
   'accept'          : accept,
   'accept-language' : acceptlanguage,
-  'accept-encoding' : acceptencodingA,
-  'accept-encoding' : acceptencodingB,
+  'accept-encoding' : f'{acceptencodingA}, {acceptencodingB}',
   'TE'              : TE,
 }
 
@@ -65,8 +63,7 @@ HinaPlainHeaders = {
   'content-type'    : contenttype,
   'accept'          : accept,
   'accept-language' : acceptlanguage,
-  'accept-encoding' : acceptencodingA,
-  'accept-encoding' : acceptencodingB,
+  'accept-encoding' : f'{acceptencodingA}, {acceptencodingB}',
   'TE'              : TE,
 }
 
